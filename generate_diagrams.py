@@ -479,10 +479,10 @@ def diagram_experimental_pipeline() -> None:
         framealpha=0.9,
     )
 
-    ax.set_title(
-        "Experimental Pipeline Overview",
-        fontsize=13, fontweight="bold", pad=12,
-    )
+    # ax.set_title(
+    #     "Experimental Pipeline Overview",
+    #     fontsize=13, fontweight="bold", pad=12,
+    # )
 
     _save(fig, "experimental_pipeline", {
         "repos": [r[0] for r in repos],
